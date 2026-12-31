@@ -1,0 +1,8 @@
+[
+  { "from": "plan",   "to": "byg",     "condition": "success", "gate": "feature-plan-godkendt" },
+  { "from": "plan",   "to": "stopped", "condition": "failure" },
+  { "from": "byg",    "to": "finish",  "condition": "success", "gate": "feature-pr-godkendt" },
+  { "from": "byg",    "to": "stopped", "condition": "failure" },
+  { "from": "finish", "to": "done",    "condition": "success" },
+  { "from": "finish", "to": "stopped", "condition": "failure" }
+]

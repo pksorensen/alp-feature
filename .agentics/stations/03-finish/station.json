@@ -1,0 +1,11 @@
+{
+  "id": "finish",
+  "name": "Afslut",
+  "trigger": {
+    "type": "dispatch_worker",
+    "run": {
+      "command": "rm -rf /tmp/alp-feature && git clone --quiet --depth 1 https://github.com/pksorensen/alp-feature /tmp/alp-feature && bash /tmp/alp-feature/tools/finish.sh",
+      "timeoutMs": 7200000
+    }
+  }
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "id": "feature-plan-godkendt",
+    "name": "Plan godkendt",
+    "description": "Linjen har læst koden og skrevet en plan. Den står i kortets seneste kommentar. Der er ikke skrevet kode endnu. Læs «HVAD DU FÅR», «DINE VALG» og «DENNE DEL». Godkender du, følger linjen sine egne anbefalinger under «DINE VALG» og bygger kun «DENNE DEL». Vil du vælge noget andet eller have planen ændret, så send den tilbage med en besked; så skriver linjen en ny plan. Vil du ikke have funktionen, så flyt kortet til «Stoppet».",
+    "requiresApproval": true
+  },
+  {
+    "id": "feature-pr-godkendt",
+    "name": "Funktion godkendt",
+    "description": "Linjen har bygget den del, planen beskriver, i et pull request med tests. Linket står i kortets seneste kommentar, sammen med det der ikke er afprøvet. Godkend her, så merger stationen «Afslut» PR'et (squash), når checks er grønne. Skal noget laves om, så send det tilbage med en besked; så retter linjen det samme PR. Har du allerede merget på GitHub, skal du stadig godkende her, så kortet bliver lukket. Vil du ikke have ændringen: luk PR'et på GitHub og flyt kortet til «Stoppet». «Afslut» merger kun dette korts eget PR.",
+    "requiresApproval": true
+  }
+]

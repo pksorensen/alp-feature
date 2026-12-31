@@ -1,0 +1,14 @@
+{
+  "id": "plan",
+  "name": "Plan",
+  "trigger": {
+    "type": "dispatch_worker",
+    "autoGit": false,
+    "initBranch": false,
+    "idleTimeoutMinutes": 15,
+    "maxTimeoutMinutes": 60
+  },
+  "operatorConfig": {
+    "notify": { "channels": ["push"] }
+  }
+}

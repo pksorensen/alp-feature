@@ -1,0 +1,9 @@
+{
+  "name": "Feature",
+  "description": "Ét kort, én ny funktion: linjen læser koden og skriver en plan, et menneske godkender planen, linjen bygger første del med tests som et pull request, og et menneske godkender igen. Derefter merger linjen.",
+  "version": "0.1.0",
+  "marketplace": {
+    "slug": "feature",
+    "tags": ["Nye funktioner", "Tests", "GitHub"]
+  }
+}

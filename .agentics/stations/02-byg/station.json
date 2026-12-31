@@ -1,0 +1,14 @@
+{
+  "id": "byg",
+  "name": "Byg",
+  "trigger": {
+    "type": "dispatch_worker",
+    "autoGit": false,
+    "initBranch": false,
+    "idleTimeoutMinutes": 20,
+    "maxTimeoutMinutes": 150
+  },
+  "operatorConfig": {
+    "notify": { "channels": ["push"] }
+  }
+}
