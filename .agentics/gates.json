@@ -8,7 +8,7 @@
   {
     "id": "feature-pr-godkendt",
     "name": "Funktion godkendt",
-    "description": "Linjen har bygget den del, planen beskriver, i et pull request med tests. Linket står i kortets seneste kommentar, sammen med det der ikke er afprøvet. Godkend her, så merger stationen «Afslut» PR'et (squash), når checks er grønne. Skal noget laves om, så send det tilbage med en besked; så retter linjen det samme PR. Har du allerede merget på GitHub, skal du stadig godkende her, så kortet bliver lukket. Vil du ikke have ændringen: luk PR'et på GitHub og flyt kortet til «Stoppet». «Afslut» merger kun dette korts eget PR.",
+    "description": "Linjen har bygget den del, planen beskriver, i et pull request med tests. Linket står i kortets seneste kommentar, sammen med det der ikke er afprøvet. Godkend her, så bringer «Opdater» PR'et på højde med standardgrenen (en agent løser en eventuel konflikt uden at ændre funktionen), og «Afslut» merger det (squash), når checks er grønne. Skal noget laves om, så send det tilbage med en besked; så retter linjen det samme PR. Har du allerede merget på GitHub, skal du stadig godkende her, så kortet bliver lukket. Vil du ikke have ændringen: luk PR'et på GitHub og flyt kortet til «Stoppet». «Afslut» merger kun dette korts eget PR.",
     "requiresApproval": true
   }
 ]

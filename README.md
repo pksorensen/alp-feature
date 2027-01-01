@@ -4,9 +4,11 @@ En Agentics-samlebåndslinje der bygger én ny funktion ad gangen. Linjen skrive
 plan, og et menneske godkender den, før der bliver skrevet kode.
 
 ```
-Plan ─▶ ⛩ Plan godkendt ─▶ Byg ─▶ ⛩ Funktion godkendt ─▶ Afslut ─▶ Færdig
- │                          │                              │
- └─────────failure──────────┴───────────failure────────────┴──▶ Stoppet
+Plan ─▶ ⛩ Plan godkendt ─▶ Byg ─▶ ⛩ Funktion godkendt ─▶ Opdater ─▶ Afslut ─▶ Færdig
+ │                          │                                  │ ▲         │
+ │                          │                          konflikt▼ │løst     │
+ │                          │                                Konflikt      │
+ └─────────failure──────────┴──────────failure───────────────────┴─────────┴──▶ Stoppet
 ```
 
 **Importér:** `https://agentics.dk/import?repo=https://github.com/pksorensen/alp-feature`
@@ -17,6 +19,8 @@ Plan ─▶ ⛩ Plan godkendt ─▶ Byg ─▶ ⛩ Funktion godkendt ─▶ Afs
 | ⛩ **Plan godkendt** | port | Et ja betyder at planens anbefalinger gælder. «Send back» giver en ny plan. |
 | **Byg** | agent | Bygger planens «DENNE DEL» med tests og åbner ét PR med titlen `feat: …`. |
 | ⛩ **Funktion godkendt** | port | «Send back» retter det samme PR. |
+| **Opdater** | kodetrin | Bringer kortets PR på højde med standardgrenen. Kun en ægte konflikt sender kortet til «Konflikt»; alt andet går videre til «Afslut». |
+| **Konflikt** | agent | Merger standardgrenen ind i det samme PR og løser konflikten, så begge sider virker. Ændrer ikke funktionen, så der er ingen ny port. Højst to runder; kræver konflikten en beslutning, stopper den. |
 | **Afslut** | kodetrin | Finder kortets eget PR og squash-merger det, når checks er grønne. |
 | **Færdig** / **Stoppet** | ingen | Endestationer. |
 

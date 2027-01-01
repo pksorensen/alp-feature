@@ -1,0 +1,14 @@
+{
+  "id": "konflikt",
+  "name": "Konflikt",
+  "trigger": {
+    "type": "dispatch_worker",
+    "autoGit": false,
+    "initBranch": false,
+    "idleTimeoutMinutes": 20,
+    "maxTimeoutMinutes": 90
+  },
+  "operatorConfig": {
+    "notify": { "channels": ["push"] }
+  }
+}
